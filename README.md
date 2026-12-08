@@ -1,7 +1,7 @@
 # Eppler 423 RC Wing: Open-Source CAD with Internal Structure
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-<!-- The DOI badge goes here after the Zenodo release. -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24974520.svg)](https://doi.org/10.5281/zenodo.24974520)
 
 A buildable SolidWorks model of a 2.1 m built-up RC wing using the high-lift **Eppler 423** airfoil. The internal structure is modelled, not just the outer shape: ribs, shear webs, aft spar, D-box, root-bay sheeting, flaps and ailerons with hinge strips, servo bays and wire routing. The carbon spar tube and the wing joiner are not modelled; the ribs have holes for the tube. Laser-cut rib files, printable 1:1 rib templates and drawings are included.
 
@@ -101,7 +101,7 @@ e423-rc-wing/
 
 ## How to cite
 
-If you use or adapt this design, please credit it. Use the **"Cite this repository"** button on GitHub, or the DOI once it is published.
+If you use or adapt this design, please credit it. Use the **"Cite this repository"** button on GitHub, or cite the DOI [10.5281/zenodo.24974520](https://doi.org/10.5281/zenodo.24974520), which always points to the latest version.
 
 ## License
 
