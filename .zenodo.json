@@ -1,0 +1,21 @@
+{
+  "title": "Eppler 423 RC Wing: Open-Source CAD with Internal Structure",
+  "upload_type": "other",
+  "description": "<p>A SolidWorks model of a 2.1 m built-up RC wing using the Eppler 423 high-lift airfoil, with its internal structure modelled: 14 ribs per panel, 3 mm shear webs on each side of the spar-tube hole, an aft spar, a 1 mm D-box, root-bay sheeting, flaps and ailerons with hinge strips, servo bays and wire routing. The 16 mm carbon spar tube and the wing joiner are not modelled; the ribs have 17 mm holes for the tube.</p><p>Includes native SolidWorks files, a STEP file for other CAD programs, DXF rib outlines for laser cutting, printable 1:1 rib templates and PDF drawings. Designed for the 2016 DBFC competition rules (GIKI, Pakistan). Design complete; not yet built or flight-tested.</p>",
+  "creators": [
+    {
+      "name": "Asim, Mohammad Abdullah"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "RC aircraft",
+    "wing design",
+    "Eppler 423",
+    "airfoil",
+    "CAD",
+    "SolidWorks"
+  ],
+  "version": "1.0.0",
+  "language": "eng"
+}
